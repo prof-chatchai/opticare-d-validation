@@ -1,0 +1,60 @@
+{"id": 1, "seed": 1, "arm": "A300", "budget_s": 300.0, "wall_s": 1.4, "best_known": 607, "status": "OPTIMAL", "objective": 607, "claimed": 607.0, "violations": 0, "lower_bound": 607.0}
+{"id": 1, "seed": 2, "arm": "A300", "budget_s": 300.0, "wall_s": 0.9, "best_known": 607, "status": "OPTIMAL", "objective": 607, "claimed": 607.0, "violations": 0, "lower_bound": 607.0}
+{"id": 1, "seed": 3, "arm": "A300", "budget_s": 300.0, "wall_s": 0.8, "best_known": 607, "status": "OPTIMAL", "objective": 607, "claimed": 607.0, "violations": 0, "lower_bound": 607.0}
+{"id": 2, "seed": 1, "arm": "A300", "budget_s": 300.0, "wall_s": 300.1, "best_known": 828, "status": "FEASIBLE", "objective": 828, "claimed": 828.0, "violations": 0, "lower_bound": 500.0}
+{"id": 2, "seed": 2, "arm": "A300", "budget_s": 300.0, "wall_s": 300.0, "best_known": 828, "status": "FEASIBLE", "objective": 828, "claimed": 828.0, "violations": 0, "lower_bound": 500.0}
+{"id": 2, "seed": 3, "arm": "A300", "budget_s": 300.0, "wall_s": 300.2, "best_known": 828, "status": "FEASIBLE", "objective": 828, "claimed": 828.0, "violations": 0, "lower_bound": 500.0}
+{"id": 3, "seed": 1, "arm": "A300", "budget_s": 300.0, "wall_s": 300.3, "best_known": 1001, "status": "FEASIBLE", "objective": 1003, "claimed": 1003.0, "violations": 0, "lower_bound": 400.0}
+{"id": 3, "seed": 2, "arm": "A300", "budget_s": 300.0, "wall_s": 300.0, "best_known": 1001, "status": "FEASIBLE", "objective": 1001, "claimed": 1001.0, "violations": 0, "lower_bound": 400.0}
+{"id": 3, "seed": 3, "arm": "A300", "budget_s": 300.0, "wall_s": 300.3, "best_known": 1001, "status": "FEASIBLE", "objective": 1001, "claimed": 1001.0, "violations": 0, "lower_bound": 301.0}
+{"id": 4, "seed": 1, "arm": "A300", "budget_s": 300.0, "wall_s": 300.3, "best_known": 1716, "status": "FEASIBLE", "objective": 1716, "claimed": 1716.0, "violations": 0, "lower_bound": 1100.0}
+{"id": 4, "seed": 2, "arm": "A300", "budget_s": 300.0, "wall_s": 300.1, "best_known": 1716, "status": "FEASIBLE", "objective": 1721, "claimed": 1721.0, "violations": 0, "lower_bound": 1100.0}
+{"id": 4, "seed": 3, "arm": "A300", "budget_s": 300.0, "wall_s": 300.0, "best_known": 1716, "status": "FEASIBLE", "objective": 1721, "claimed": 1721.0, "violations": 0, "lower_bound": 1100.0}
+{"id": 5, "seed": 1, "arm": "A300", "budget_s": 300.0, "wall_s": 300.1, "best_known": 1143, "status": "FEASIBLE", "objective": 1254, "claimed": 1254.0, "violations": 0, "lower_bound": 100.0}
+{"id": 5, "seed": 2, "arm": "A300", "budget_s": 300.0, "wall_s": 300.0, "best_known": 1143, "status": "FEASIBLE", "objective": 1245, "claimed": 1245.0, "violations": 0, "lower_bound": 100.0}
+{"id": 5, "seed": 3, "arm": "A300", "budget_s": 300.0, "wall_s": 300.0, "best_known": 1143, "status": "FEASIBLE", "objective": 1237, "claimed": 1237.0, "violations": 0, "lower_bound": 100.0}
+{"id": 6, "seed": 1, "arm": "A300", "budget_s": 300.0, "wall_s": 300.0, "best_known": 1950, "status": "FEASIBLE", "objective": 2070, "claimed": 2070.0, "violations": 0, "lower_bound": 203.0}
+{"id": 6, "seed": 2, "arm": "A300", "budget_s": 300.0, "wall_s": 300.0, "best_known": 1950, "status": "FEASIBLE", "objective": 2152, "claimed": 2152.0, "violations": 0, "lower_bound": 203.0}
+{"id": 6, "seed": 3, "arm": "A300", "budget_s": 300.0, "wall_s": 300.0, "best_known": 1950, "status": "FEASIBLE", "objective": 2155, "claimed": 2155.0, "violations": 0, "lower_bound": 203.0}
+{"id": 7, "seed": 1, "arm": "A300", "budget_s": 300.0, "wall_s": 300.1, "best_known": 1056, "status": "FEASIBLE", "objective": 1171, "claimed": 1171.0, "violations": 0, "lower_bound": 29.0}
+{"id": 7, "seed": 2, "arm": "A300", "budget_s": 300.0, "wall_s": 300.2, "best_known": 1056, "status": "FEASIBLE", "objective": 1182, "claimed": 1182.0, "violations": 0, "lower_bound": 29.0}
+{"id": 7, "seed": 3, "arm": "A300", "budget_s": 300.0, "wall_s": 300.3, "best_known": 1056, "status": "FEASIBLE", "objective": 1174, "claimed": 1174.0, "violations": 0, "lower_bound": 29.0}
+{"id": 8, "seed": 1, "arm": "A300", "budget_s": 300.0, "wall_s": 300.2, "best_known": 1308, "status": "FEASIBLE", "objective": 1845, "claimed": 1845.0, "violations": 0, "lower_bound": 1237.0}
+{"id": 8, "seed": 2, "arm": "A300", "budget_s": 300.0, "wall_s": 300.6, "best_known": 1308, "status": "FEASIBLE", "objective": 2030, "claimed": 2030.0, "violations": 0, "lower_bound": 1236.0}
+{"id": 8, "seed": 3, "arm": "A300", "budget_s": 300.0, "wall_s": 300.1, "best_known": 1308, "status": "FEASIBLE", "objective": 1642, "claimed": 1642.0, "violations": 0, "lower_bound": 1237.0}
+{"id": 9, "seed": 1, "arm": "A300", "budget_s": 300.0, "wall_s": 300.3, "best_known": 439, "status": "FEASIBLE", "objective": 673, "claimed": 673.0, "violations": 0, "lower_bound": 403.0}
+{"id": 9, "seed": 2, "arm": "A300", "budget_s": 300.0, "wall_s": 300.4, "best_known": 439, "status": "FEASIBLE", "objective": 461, "claimed": 461.0, "violations": 0, "lower_bound": 403.0}
+{"id": 9, "seed": 3, "arm": "A300", "budget_s": 300.0, "wall_s": 300.1, "best_known": 439, "status": "FEASIBLE", "objective": 454, "claimed": 454.0, "violations": 0, "lower_bound": 433.0}
+{"id": 10, "seed": 1, "arm": "A300", "budget_s": 300.0, "wall_s": 301.8, "best_known": 4631, "status": "FEASIBLE", "objective": 5165, "claimed": 5165.0, "violations": 0, "lower_bound": 10.0}
+{"id": 10, "seed": 2, "arm": "A300", "budget_s": 300.0, "wall_s": 300.8, "best_known": 4631, "status": "FEASIBLE", "objective": 5099, "claimed": 5099.0, "violations": 0, "lower_bound": 10.0}
+{"id": 10, "seed": 3, "arm": "A300", "budget_s": 300.0, "wall_s": 300.4, "best_known": 4631, "status": "FEASIBLE", "objective": 5286, "claimed": 5286.0, "violations": 0, "lower_bound": 10.0}
+{"id": 11, "seed": 1, "arm": "A300", "budget_s": 300.0, "wall_s": 300.1, "best_known": 3443, "status": "FEASIBLE", "objective": 3593, "claimed": 3593.0, "violations": 0, "lower_bound": 5.0}
+{"id": 11, "seed": 2, "arm": "A300", "budget_s": 300.0, "wall_s": 300.9, "best_known": 3443, "status": "FEASIBLE", "objective": 3707, "claimed": 3707.0, "violations": 0, "lower_bound": 5.0}
+{"id": 11, "seed": 3, "arm": "A300", "budget_s": 300.0, "wall_s": 300.1, "best_known": 3443, "status": "FEASIBLE", "objective": 3815, "claimed": 3815.0, "violations": 0, "lower_bound": 5.0}
+{"id": 12, "seed": 1, "arm": "A300", "budget_s": 300.0, "wall_s": 300.3, "best_known": 4040, "status": "FEASIBLE", "objective": 6568, "claimed": 6568.0, "violations": 0, "lower_bound": 879.0}
+{"id": 12, "seed": 2, "arm": "A300", "budget_s": 300.0, "wall_s": 300.1, "best_known": 4040, "status": "FEASIBLE", "objective": 5427, "claimed": 5427.0, "violations": 0, "lower_bound": 924.0}
+{"id": 12, "seed": 3, "arm": "A300", "budget_s": 300.0, "wall_s": 300.7, "best_known": 4040, "status": "FEASIBLE", "objective": 5885, "claimed": 5885.0, "violations": 0, "lower_bound": 879.0}
+{"id": 13, "seed": 1, "arm": "A300", "budget_s": 300.0, "wall_s": 300.6, "best_known": 1486, "status": "FEASIBLE", "objective": 7501, "claimed": 7501.0, "violations": 0, "lower_bound": 209.0}
+{"id": 13, "seed": 2, "arm": "A300", "budget_s": 300.0, "wall_s": 304.7, "best_known": 1486, "status": "FEASIBLE", "objective": 6697, "claimed": 6697.0, "violations": 0, "lower_bound": 529.0}
+{"id": 13, "seed": 3, "arm": "A300", "budget_s": 300.0, "wall_s": 303.8, "best_known": 1486, "status": "FEASIBLE", "objective": 12384, "claimed": 12384.0, "violations": 0, "lower_bound": 209.0}
+{"id": 14, "seed": 1, "arm": "A300", "budget_s": 300.0, "wall_s": 300.4, "best_known": 1280, "status": "FEASIBLE", "objective": 2715, "claimed": 2715.0, "violations": 0, "lower_bound": 1252.0}
+{"id": 14, "seed": 2, "arm": "A300", "budget_s": 300.0, "wall_s": 300.3, "best_known": 1280, "status": "FEASIBLE", "objective": 2151, "claimed": 2151.0, "violations": 0, "lower_bound": 1252.0}
+{"id": 14, "seed": 3, "arm": "A300", "budget_s": 300.0, "wall_s": 302.3, "best_known": 1280, "status": "FEASIBLE", "objective": 5858, "claimed": 5858.0, "violations": 0, "lower_bound": 1251.0}
+{"id": 15, "seed": 1, "arm": "A300", "budget_s": 300.0, "wall_s": 300.3, "best_known": 4378, "status": "FEASIBLE", "objective": 13225, "claimed": 13225.0, "violations": 0, "lower_bound": 3756.0}
+{"id": 15, "seed": 2, "arm": "A300", "budget_s": 300.0, "wall_s": 300.1, "best_known": 4378, "status": "FEASIBLE", "objective": 7499, "claimed": 7499.0, "violations": 0, "lower_bound": 3757.0}
+{"id": 15, "seed": 3, "arm": "A300", "budget_s": 300.0, "wall_s": 300.1, "best_known": 4378, "status": "FEASIBLE", "objective": 6677, "claimed": 6677.0, "violations": 0, "lower_bound": 3757.0}
+{"id": 16, "seed": 1, "arm": "A300", "budget_s": 300.0, "wall_s": 300.6, "best_known": 3225, "status": "FEASIBLE", "objective": 4668, "claimed": 4668.0, "violations": 0, "lower_bound": 31.0}
+{"id": 16, "seed": 2, "arm": "A300", "budget_s": 300.0, "wall_s": 300.1, "best_known": 3225, "status": "FEASIBLE", "objective": 4542, "claimed": 4542.0, "violations": 0, "lower_bound": 32.0}
+{"id": 16, "seed": 3, "arm": "A300", "budget_s": 300.0, "wall_s": 300.1, "best_known": 3225, "status": "FEASIBLE", "objective": 4763, "claimed": 4763.0, "violations": 0, "lower_bound": 32.0}
+{"id": 17, "seed": 1, "arm": "A300", "budget_s": 300.0, "wall_s": 300.1, "best_known": 5851, "status": "FEASIBLE", "objective": 9158, "claimed": 9158.0, "violations": 0, "lower_bound": 28.0}
+{"id": 17, "seed": 2, "arm": "A300", "budget_s": 300.0, "wall_s": 301.4, "best_known": 5851, "status": "FEASIBLE", "objective": 10077, "claimed": 10077.0, "violations": 0, "lower_bound": 28.0}
+{"id": 17, "seed": 3, "arm": "A300", "budget_s": 300.0, "wall_s": 300.4, "best_known": 5851, "status": "FEASIBLE", "objective": 10075, "claimed": 10075.0, "violations": 0, "lower_bound": 28.0}
+{"id": 18, "seed": 1, "arm": "A300", "budget_s": 300.0, "wall_s": 300.3, "best_known": 4760, "status": "FEASIBLE", "objective": 7544, "claimed": 7544.0, "violations": 0, "lower_bound": 20.0}
+{"id": 18, "seed": 2, "arm": "A300", "budget_s": 300.0, "wall_s": 300.1, "best_known": 4760, "status": "FEASIBLE", "objective": 7342, "claimed": 7342.0, "violations": 0, "lower_bound": 20.0}
+{"id": 18, "seed": 3, "arm": "A300", "budget_s": 300.0, "wall_s": 300.1, "best_known": 4760, "status": "FEASIBLE", "objective": 7343, "claimed": 7343.0, "violations": 0, "lower_bound": 20.0}
+{"id": 19, "seed": 1, "arm": "A300", "budget_s": 300.0, "wall_s": 300.1, "best_known": 3715, "status": "FEASIBLE", "objective": 7943, "claimed": 7943.0, "violations": 0, "lower_bound": 23.0}
+{"id": 20, "seed": 1, "arm": "A300", "budget_s": 300.0, "wall_s": 300.5, "best_known": 7480, "status": "UNKNOWN", "error": "no schedule"}
+{"id": 21, "seed": 1, "arm": "A300", "budget_s": 300.0, "wall_s": 301.0, "best_known": 32129, "status": "UNKNOWN", "error": "no schedule"}
+{"id": 22, "seed": 1, "arm": "A300", "budget_s": 300.0, "wall_s": 301.3, "best_known": 87848, "status": "UNKNOWN", "error": "no schedule"}
+{"id": 23, "seed": 1, "arm": "A300", "budget_s": 300.0, "wall_s": 307.7, "best_known": 44819, "status": "UNKNOWN", "error": "no schedule"}
+{"id": 24, "seed": 1, "arm": "A300", "budget_s": 300.0, "wall_s": 863.3, "best_known": 71765, "status": "UNKNOWN", "error": "no schedule"}

@@ -1,0 +1,75 @@
+{
+ "experiment": "X3 ablation",
+ "budget_s": 30.0,
+ "clock": "end-to-end incl. model build",
+ "workers": 4,
+ "instances": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18
+ ],
+ "seeds": [
+  1,
+  2,
+  3
+ ],
+ "arms": [
+  "A",
+  "Bp_s33_33_r20",
+  "Bp_s17_17_r20",
+  "Bp_s50_25_r20",
+  "Bp_s17_50_r20",
+  "Bp_s33_33_r10",
+  "Bp_s33_33_r40"
+ ],
+ "variants": {
+  "Bp_s33_33_r20": {
+   "p1": 0.3333333333333333,
+   "p2": 0.3333333333333333,
+   "rho": 0.2
+  },
+  "Bp_s17_17_r20": {
+   "p1": 0.16666666666666666,
+   "p2": 0.16666666666666666,
+   "rho": 0.2
+  },
+  "Bp_s50_25_r20": {
+   "p1": 0.5,
+   "p2": 0.25,
+   "rho": 0.2
+  },
+  "Bp_s17_50_r20": {
+   "p1": 0.16666666666666666,
+   "p2": 0.5,
+   "rho": 0.2
+  },
+  "Bp_s33_33_r10": {
+   "p1": 0.3333333333333333,
+   "p2": 0.3333333333333333,
+   "rho": 0.1
+  },
+  "Bp_s33_33_r40": {
+   "p1": 0.3333333333333333,
+   "p2": 0.3333333333333333,
+   "rho": 0.4
+  }
+ },
+ "status": "exploratory",
+ "test": "two-sided Wilcoxon on per-instance median penalty vs A; descriptive; failures reported as counts",
+ "note": "runs sequentially after v4/v5; other machine workload not controlled"
+}

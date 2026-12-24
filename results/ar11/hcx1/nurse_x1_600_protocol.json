@@ -1,0 +1,40 @@
+{
+ "experiment": "X1 600 s",
+ "arms": [
+  "A600",
+  "Bp600"
+ ],
+ "definition": "arms A and Bp of experiment 3 with T=600 s (Bp phases T/3)",
+ "budget_s": 600.0,
+ "clock": "end-to-end incl. model build",
+ "workers": 4,
+ "instances": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18
+ ],
+ "seeds": [
+  1,
+  2,
+  3
+ ],
+ "runs": 108,
+ "status": "exploratory",
+ "test": "two-sided Wilcoxon on per-instance median penalty Bp600 vs A600; descriptive; failures reported as counts",
+ "note": "runs sequentially after X3; other machine workload not controlled"
+}

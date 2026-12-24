@@ -1,0 +1,24 @@
+{"id": 1, "status": "OPTIMAL", "wall_s": 0.6, "best_known": 607, "violations": 0, "objective": 607, "lower_bound": 607.0, "gap_to_best_known_pct": 0.0}
+{"id": 2, "status": "FEASIBLE", "wall_s": 30.0, "best_known": 828, "violations": 0, "objective": 828, "lower_bound": 208.0, "gap_to_best_known_pct": 0.0}
+{"id": 3, "status": "FEASIBLE", "wall_s": 30.3, "best_known": 1001, "violations": 0, "objective": 1003, "lower_bound": 301.0, "gap_to_best_known_pct": 0.2}
+{"id": 4, "status": "FEASIBLE", "wall_s": 30.0, "best_known": 1716, "violations": 0, "objective": 1820, "lower_bound": 1000.0, "gap_to_best_known_pct": 6.1}
+{"id": 5, "status": "FEASIBLE", "wall_s": 30.3, "best_known": 1143, "violations": 0, "objective": 1340, "lower_bound": 1.0, "gap_to_best_known_pct": 17.2}
+{"id": 6, "status": "FEASIBLE", "wall_s": 30.1, "best_known": 1950, "violations": 0, "objective": 2451, "lower_bound": 201.0, "gap_to_best_known_pct": 25.7}
+{"id": 7, "status": "FEASIBLE", "wall_s": 30.0, "best_known": 1056, "violations": 0, "objective": 1227, "lower_bound": 29.0, "gap_to_best_known_pct": 16.2}
+{"id": 8, "status": "FEASIBLE", "wall_s": 30.1, "best_known": 1308, "violations": 0, "objective": 3160, "lower_bound": 1227.0, "gap_to_best_known_pct": 141.6}
+{"id": 9, "status": "FEASIBLE", "wall_s": 30.2, "best_known": 439, "violations": 0, "objective": 607, "lower_bound": 400.0, "gap_to_best_known_pct": 38.3}
+{"id": 10, "status": "FEASIBLE", "wall_s": 30.1, "best_known": 4631, "violations": 0, "objective": 5915, "lower_bound": 10.0, "gap_to_best_known_pct": 27.7}
+{"id": 11, "status": "FEASIBLE", "wall_s": 30.1, "best_known": 3443, "violations": 0, "objective": 5284, "lower_bound": 5.0, "gap_to_best_known_pct": 53.5}
+{"id": 12, "status": "FEASIBLE", "wall_s": 30.3, "best_known": 4040, "violations": 0, "objective": 14635, "lower_bound": 22.0, "gap_to_best_known_pct": 262.3}
+{"id": 13, "status": "FEASIBLE", "wall_s": 31.1, "best_known": 1486, "violations": 0, "objective": 47376, "lower_bound": 76.0, "gap_to_best_known_pct": 3088.2}
+{"id": 14, "status": "FEASIBLE", "wall_s": 30.2, "best_known": 1280, "violations": 0, "objective": 4368, "lower_bound": 1252.0, "gap_to_best_known_pct": 241.2}
+{"id": 15, "status": "FEASIBLE", "wall_s": 30.2, "best_known": 4378, "violations": 0, "objective": 14485, "lower_bound": 3750.0, "gap_to_best_known_pct": 230.9}
+{"id": 16, "status": "FEASIBLE", "wall_s": 30.1, "best_known": 3225, "violations": 0, "objective": 6395, "lower_bound": 29.0, "gap_to_best_known_pct": 98.3}
+{"id": 17, "status": "FEASIBLE", "wall_s": 30.5, "best_known": 5851, "violations": 0, "objective": 15219, "lower_bound": 28.0, "gap_to_best_known_pct": 160.1}
+{"id": 18, "status": "FEASIBLE", "wall_s": 30.0, "best_known": 4760, "violations": 0, "objective": 14000, "lower_bound": 20.0, "gap_to_best_known_pct": 194.1}
+{"id": 19, "status": "UNKNOWN", "wall_s": 30.1, "best_known": 3715}
+{"id": 20, "status": "UNKNOWN", "wall_s": 30.1, "best_known": 7480}
+{"id": 21, "status": "UNKNOWN", "wall_s": 32.1, "best_known": 32129}
+{"id": 22, "status": "UNKNOWN", "wall_s": 31.0, "best_known": 87848}
+{"id": 23, "status": "UNKNOWN", "wall_s": 37.1, "best_known": 44819}
+{"id": 24, "status": "UNKNOWN", "wall_s": 55.0, "best_known": 71765}

@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite it as below."
+title: "OptiCare D: independent validators and a negative result for certified local branching"
+version: 1.0.0
+license: MIT
+authors:
+  - family-names: Tritham
+    given-names: Chatchai
+    orcid: "https://orcid.org/0000-0001-7899-228X"
+    affiliation: "International College, Rajamangala University of Technology Krungthep"
+  - family-names: Tritham
+    given-names: Chattabhorn
+    orcid: "https://orcid.org/0009-0003-2408-7374"
+    affiliation: "International College, Rajamangala University of Technology Krungthep"
+  - family-names: Soontornpipit
+    given-names: Pichitpong
+    affiliation: "Faculty of Public Health, Mahidol University"

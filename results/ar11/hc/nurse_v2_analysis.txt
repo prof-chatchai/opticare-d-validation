@@ -1,0 +1,9 @@
+runs without schedule: {('main', 'A', 30): 0, ('main', 'B02', 30): 3, ('main', 'LNS', 30): 5, ('sens_radius', 'B01', 30): 0, ('sens_radius', 'B04', 30): 0}
+MAIN B02 vs A {'n': 18, 'arm_better': 3, 'arm_worse': 13, 'tied': 2, 'median_rel_pct': 12.32, 'p_raw': np.float64(0.0013), 'p_bonf2': np.float64(0.0027)}
+MAIN LNS vs A {'n': 17, 'arm_better': 4, 'arm_worse': 11, 'tied': 2, 'median_rel_pct': 0.17, 'p_raw': np.float64(0.0609), 'p_bonf2': np.float64(0.1218)}
+SENS radius B01 vs A(main, seeds1-3 only not separated) {'n': 18, 'arm_better': 6, 'arm_worse': 10, 'tied': 2, 'median_rel_pct': 1.32, 'p_raw': np.float64(0.1208), 'p_bonf2': np.float64(0.2417)}
+SENS radius B04 vs A {'n': 18, 'arm_better': 7, 'arm_worse': 9, 'tied': 2, 'median_rel_pct': 0.06, 'p_raw': np.float64(0.3259), 'p_bonf2': np.float64(0.6517)}
+SENS budget60 B02 vs A {'n': 18, 'arm_better': 2, 'arm_worse': 14, 'tied': 2, 'median_rel_pct': 4.66, 'p_raw': np.float64(0.0009), 'p_bonf2': np.float64(0.0019)}
+SENS budget60 LNS vs A {'n': 18, 'arm_better': 3, 'arm_worse': 12, 'tied': 3, 'median_rel_pct': 2.65, 'p_raw': np.float64(0.0171), 'p_bonf2': np.float64(0.0341)}
+certified B02 main: 5 of 90
+violations>0: 0

@@ -1,0 +1,30 @@
+{
+ "title": "OptiCare D: independent validators and a negative result for certified local branching",
+ "upload_type": "software",
+ "description": "Independent solver-free validators for an aviation allocation-and-scheduling benchmark and 24 nurse rostering instances, the experiment scripts, pre-written protocols, raw run logs and re-analysis scripts for a matched-budget comparison of certified local branching with plain CP-SAT. Benchmark data are not redistributed; scripts/acquire_data.py downloads them from the original sources.",
+ "creators": [
+  {
+   "name": "Tritham, Chatchai",
+   "affiliation": "International College, Rajamangala University of Technology Krungthep",
+   "orcid": "0000-0001-7899-228X"
+  },
+  {
+   "name": "Tritham, Chattabhorn",
+   "affiliation": "International College, Rajamangala University of Technology Krungthep",
+   "orcid": "0009-0003-2408-7374"
+  },
+  {
+   "name": "Soontornpipit, Pichitpong",
+   "affiliation": "Faculty of Public Health, Mahidol University"
+  }
+ ],
+ "license": "MIT",
+ "keywords": [
+  "nurse rostering",
+  "workforce scheduling",
+  "benchmark validation",
+  "negative results",
+  "reproducibility",
+  "constraint programming"
+ ]
+}

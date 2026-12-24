@@ -1,0 +1,352 @@
+[
+ {
+  "instance": 1,
+  "claimed": 607,
+  "objective": 607,
+  "violations": 0,
+  "first": []
+ },
+ {
+  "instance": 10,
+  "claimed": 4631,
+  "objective": 4631,
+  "violations": 0,
+  "first": []
+ },
+ {
+  "instance": 10,
+  "claimed": 4797,
+  "objective": 4797,
+  "violations": 0,
+  "first": []
+ },
+ {
+  "instance": 11,
+  "claimed": 3443,
+  "objective": 3443,
+  "violations": 0,
+  "first": []
+ },
+ {
+  "instance": 11,
+  "claimed": 3661,
+  "objective": 3661,
+  "violations": 0,
+  "first": []
+ },
+ {
+  "instance": 12,
+  "claimed": 4040,
+  "objective": 4040,
+  "violations": 0,
+  "first": []
+ },
+ {
+  "instance": 12,
+  "claimed": 4046,
+  "objective": 4046,
+  "violations": 0,
+  "first": []
+ },
+ {
+  "instance": 13,
+  "claimed": 1486,
+  "objective": 1486,
+  "violations": 0,
+  "first": []
+ },
+ {
+  "instance": 13,
+  "claimed": 1592,
+  "objective": 1592,
+  "violations": 0,
+  "first": []
+ },
+ {
+  "instance": 14,
+  "claimed": 1280,
+  "objective": 1280,
+  "violations": 0,
+  "first": []
+ },
+ {
+  "instance": 14,
+  "claimed": 1300,
+  "objective": 1300,
+  "violations": 0,
+  "first": []
+ },
+ {
+  "instance": 15,
+  "claimed": 4378,
+  "objective": 4378,
+  "violations": 0,
+  "first": []
+ },
+ {
+  "instance": 15,
+  "claimed": 4681,
+  "objective": 4681,
+  "violations": 0,
+  "first": []
+ },
+ {
+  "instance": 16,
+  "claimed": 3225,
+  "objective": 3225,
+  "violations": 0,
+  "first": []
+ },
+ {
+  "instance": 16,
+  "claimed": 3233,
+  "objective": 3233,
+  "violations": 0,
+  "first": []
+ },
+ {
+  "instance": 17,
+  "claimed": 5851,
+  "objective": 5851,
+  "violations": 0,
+  "first": []
+ },
+ {
+  "instance": 17,
+  "claimed": 5872,
+  "objective": 5872,
+  "violations": 0,
+  "first": []
+ },
+ {
+  "instance": 18,
+  "claimed": 4760,
+  "objective": 4760,
+  "violations": 0,
+  "first": []
+ },
+ {
+  "instance": 18,
+  "claimed": 4969,
+  "objective": 4969,
+  "violations": 0,
+  "first": []
+ },
+ {
+  "instance": 18,
+  "claimed": 4971,
+  "objective": 4971,
+  "violations": 0,
+  "first": []
+ },
+ {
+  "instance": 19,
+  "claimed": 3715,
+  "objective": 3715,
+  "violations": 0,
+  "first": []
+ },
+ {
+  "instance": 19,
+  "claimed": 3716,
+  "objective": 3716,
+  "violations": 0,
+  "first": []
+ },
+ {
+  "instance": 2,
+  "claimed": 828,
+  "objective": 828,
+  "violations": 0,
+  "first": []
+ },
+ {
+  "instance": 2,
+  "claimed": 837,
+  "objective": 837,
+  "violations": 0,
+  "first": []
+ },
+ {
+  "instance": 20,
+  "claimed": 7480,
+  "objective": 7480,
+  "violations": 0,
+  "first": []
+ },
+ {
+  "instance": 20,
+  "claimed": 9750,
+  "objective": 9750,
+  "violations": 0,
+  "first": []
+ },
+ {
+  "instance": 21,
+  "claimed": 32129,
+  "objective": 32129,
+  "violations": 0,
+  "first": []
+ },
+ {
+  "instance": 21,
+  "claimed": 36084,
+  "objective": 36084,
+  "violations": 0,
+  "first": []
+ },
+ {
+  "instance": 22,
+  "claimed": 87848,
+  "objective": 87848,
+  "violations": 0,
+  "first": []
+ },
+ {
+  "instance": 23,
+  "claimed": 44819,
+  "objective": 44819,
+  "violations": 0,
+  "first": []
+ },
+ {
+  "instance": 23,
+  "claimed": 54384,
+  "objective": 54384,
+  "violations": 0,
+  "first": []
+ },
+ {
+  "instance": 23,
+  "claimed": 60932,
+  "objective": 60932,
+  "violations": 0,
+  "first": []
+ },
+ {
+  "instance": 24,
+  "claimed": 138878,
+  "objective": 138878,
+  "violations": 0,
+  "first": []
+ },
+ {
+  "instance": 24,
+  "claimed": 156858,
+  "objective": 156858,
+  "violations": 0,
+  "first": []
+ },
+ {
+  "instance": 24,
+  "claimed": 71765,
+  "objective": 71765,
+  "violations": 0,
+  "first": []
+ },
+ {
+  "instance": 3,
+  "claimed": 1001,
+  "objective": 1001,
+  "violations": 0,
+  "first": []
+ },
+ {
+  "instance": 3,
+  "claimed": 1002,
+  "objective": 1002,
+  "violations": 0,
+  "first": []
+ },
+ {
+  "instance": 4,
+  "claimed": 1716,
+  "objective": 1716,
+  "violations": 0,
+  "first": []
+ },
+ {
+  "instance": 4,
+  "claimed": 1718,
+  "objective": 1718,
+  "violations": 0,
+  "first": []
+ },
+ {
+  "instance": 5,
+  "claimed": 1143,
+  "objective": 1143,
+  "violations": 0,
+  "first": []
+ },
+ {
+  "instance": 5,
+  "claimed": 1144,
+  "objective": 1144,
+  "violations": 0,
+  "first": []
+ },
+ {
+  "instance": 6,
+  "claimed": 1950,
+  "objective": 1950,
+  "violations": 0,
+  "first": []
+ },
+ {
+  "instance": 6,
+  "claimed": 1952,
+  "objective": 1952,
+  "violations": 0,
+  "first": []
+ },
+ {
+  "instance": 7,
+  "claimed": 1056,
+  "objective": 1056,
+  "violations": 0,
+  "first": []
+ },
+ {
+  "instance": 7,
+  "claimed": 1057,
+  "objective": 1057,
+  "violations": 0,
+  "first": []
+ },
+ {
+  "instance": 8,
+  "claimed": 1308,
+  "objective": 1308,
+  "violations": 0,
+  "first": []
+ },
+ {
+  "instance": 8,
+  "claimed": 1314,
+  "objective": 1314,
+  "violations": 0,
+  "first": []
+ },
+ {
+  "instance": 8,
+  "claimed": 1315,
+  "objective": 1315,
+  "violations": 0,
+  "first": []
+ },
+ {
+  "instance": 9,
+  "claimed": 439,
+  "objective": 439,
+  "violations": 0,
+  "first": []
+ },
+ {
+  "instance": 9,
+  "claimed": 449,
+  "objective": 449,
+  "violations": 0,
+  "first": []
+ }
+]

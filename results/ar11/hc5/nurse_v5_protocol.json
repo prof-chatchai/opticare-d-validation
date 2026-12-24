@@ -1,0 +1,36 @@
+{
+ "arm": "Bp300",
+ "definition": "arm Bp of experiment 3 with T=300 s (phases T/3)",
+ "budget_s": 300.0,
+ "clock": "end-to-end incl. model build",
+ "workers": 4,
+ "instances": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18
+ ],
+ "seeds": [
+  1,
+  2,
+  3
+ ],
+ "runs": 54,
+ "comparator": "A300 from experiment v4",
+ "status": "exploratory",
+ "test": "two-sided Wilcoxon on per-instance medians vs A300; failures reported as counts"
+}

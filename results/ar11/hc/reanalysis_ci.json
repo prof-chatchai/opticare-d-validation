@@ -1,0 +1,217 @@
+{
+  "boot": 10000,
+  "seed": 0,
+  "note": "post hoc, instance-level percentile bootstrap; not part of the declared protocols",
+  "exp1": {
+    "groups": [
+      [
+        "A_plain",
+        "None",
+        "None"
+      ],
+      [
+        "B_certLB",
+        "None",
+        "None"
+      ]
+    ],
+    "('B_certLB', None, None) vs ('A_plain', None, None)": {
+      "n_instances": 18,
+      "better": 5,
+      "worse": 11,
+      "tied": 2,
+      "median_rel_diff_pct": 7.42,
+      "wilcoxon_p_relative": 0.0151,
+      "wilcoxon_p_absolute": 0.0113,
+      "boot95_median_rel_diff_pct": [
+        -0.09,
+        15.1
+      ]
+    }
+  },
+  "exp2": {
+    "groups": [
+      [
+        "A",
+        "30",
+        "None"
+      ],
+      [
+        "A",
+        "60",
+        "None"
+      ],
+      [
+        "B01",
+        "30",
+        "None"
+      ],
+      [
+        "B02",
+        "30",
+        "None"
+      ],
+      [
+        "B02",
+        "60",
+        "None"
+      ],
+      [
+        "B04",
+        "30",
+        "None"
+      ],
+      [
+        "LNS",
+        "30",
+        "None"
+      ],
+      [
+        "LNS",
+        "60",
+        "None"
+      ]
+    ],
+    "('B01', 30, None) vs ('A', 30, None)": {
+      "n_instances": 18,
+      "better": 6,
+      "worse": 10,
+      "tied": 2,
+      "median_rel_diff_pct": 1.32,
+      "wilcoxon_p_relative": 0.1208,
+      "wilcoxon_p_absolute": 0.0557,
+      "boot95_median_rel_diff_pct": [
+        -0.33,
+        9.47
+      ]
+    },
+    "('B02', 30, None) vs ('A', 30, None)": {
+      "n_instances": 18,
+      "better": 3,
+      "worse": 13,
+      "tied": 2,
+      "median_rel_diff_pct": 12.32,
+      "wilcoxon_p_relative": 0.0013,
+      "wilcoxon_p_absolute": 0.0016,
+      "boot95_median_rel_diff_pct": [
+        2.25,
+        17.19
+      ]
+    },
+    "('B04', 30, None) vs ('A', 30, None)": {
+      "n_instances": 18,
+      "better": 7,
+      "worse": 9,
+      "tied": 2,
+      "median_rel_diff_pct": 0.06,
+      "wilcoxon_p_relative": 0.3259,
+      "wilcoxon_p_absolute": 0.2146,
+      "boot95_median_rel_diff_pct": [
+        -0.78,
+        8.51
+      ]
+    },
+    "('LNS', 30, None) vs ('A', 30, None)": {
+      "n_instances": 17,
+      "better": 4,
+      "worse": 11,
+      "tied": 2,
+      "median_rel_diff_pct": 0.17,
+      "wilcoxon_p_relative": 0.0609,
+      "wilcoxon_p_absolute": 0.0467,
+      "boot95_median_rel_diff_pct": [
+        0.0,
+        4.39
+      ]
+    },
+    "('B02', 60, None) vs ('A', 60, None)": {
+      "n_instances": 18,
+      "better": 2,
+      "worse": 14,
+      "tied": 2,
+      "median_rel_diff_pct": 4.66,
+      "wilcoxon_p_relative": 0.0009,
+      "wilcoxon_p_absolute": 0.0008,
+      "boot95_median_rel_diff_pct": [
+        0.53,
+        7.44
+      ]
+    },
+    "('LNS', 60, None) vs ('A', 60, None)": {
+      "n_instances": 18,
+      "better": 3,
+      "worse": 12,
+      "tied": 3,
+      "median_rel_diff_pct": 2.65,
+      "wilcoxon_p_relative": 0.0171,
+      "wilcoxon_p_absolute": 0.0468,
+      "boot95_median_rel_diff_pct": [
+        0.0,
+        6.79
+      ]
+    }
+  },
+  "exp3": {
+    "groups": [
+      [
+        "A",
+        "30.0",
+        "None"
+      ],
+      [
+        "Alin2",
+        "30.0",
+        "None"
+      ],
+      [
+        "Bp",
+        "30.0",
+        "None"
+      ],
+      [
+        "LNSp",
+        "30.0",
+        "None"
+      ]
+    ],
+    "('Alin2', 30.0, None) vs ('A', 30.0, None)": {
+      "n_instances": 18,
+      "better": 10,
+      "worse": 5,
+      "tied": 3,
+      "median_rel_diff_pct": -0.3,
+      "wilcoxon_p_relative": 0.8203,
+      "wilcoxon_p_absolute": 0.8424,
+      "boot95_median_rel_diff_pct": [
+        -2.27,
+        0.98
+      ]
+    },
+    "('Bp', 30.0, None) vs ('A', 30.0, None)": {
+      "n_instances": 18,
+      "better": 3,
+      "worse": 12,
+      "tied": 3,
+      "median_rel_diff_pct": 5.94,
+      "wilcoxon_p_relative": 0.0045,
+      "wilcoxon_p_absolute": 0.009,
+      "boot95_median_rel_diff_pct": [
+        0.0,
+        17.63
+      ]
+    },
+    "('LNSp', 30.0, None) vs ('A', 30.0, None)": {
+      "n_instances": 18,
+      "better": 3,
+      "worse": 13,
+      "tied": 2,
+      "median_rel_diff_pct": 4.64,
+      "wilcoxon_p_relative": 0.0084,
+      "wilcoxon_p_absolute": 0.0214,
+      "boot95_median_rel_diff_pct": [
+        0.1,
+        10.36
+      ]
+    }
+  }
+}
